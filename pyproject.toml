@@ -1,0 +1,19 @@
+[project]
+name = "calcopy"
+version = "0.1.0"
+description = "Copy events between macOS calendars via EventKit"
+authors = [
+    {name = "M Freshour", email = "mgfreshour@gmail.com"},
+]
+dependencies = ["pyobjc-framework-EventKit"]
+requires-python = ">=3.7"
+readme = "README.md"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+
+[tool.pdm]
+distribution = true
